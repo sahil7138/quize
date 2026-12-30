@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Game</title>
+  <style>
+    body { background-color: #2438a6; font-family: Arial; }
+    h1 { color: white; text-align: center; }
+    .box { background-color: white; max-width: 450px; margin: 20px auto; padding: 20px; border-radius: 15px; }
+    label { display: inline-block; margin: 8px; cursor: pointer; }
+    span { display: none; font-weight: bold; }
+    .right:checked + label + span { display: inline; color: green; }
+    .wrong:checked + label + span { display: inline; color: red; }
+    .button { display: block; margin: 20px auto; padding: 12px 25px; background-color: yellow; border: none; border-radius: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Web Quiz Game</h1>
+  <form>
+  <div class="box">
+    <h3>1. Which tag makes the largest heading?</h3>
+    <input type="radio" name="q1" id="q10" class="wrong">
+    <label for="q10">h6</label>
+    <span>Wrong, try again.</span><br>
+    <input type="radio" name="q1" id="q11" class="right">
+    <label for="q11">h1</label>
+    <span>Correct!</span><br>
+    <input type="radio" name="q1" id="q12" class="wrong">
+    <label for="q12">head</label>
+    <span>Wrong, try again.</span><br>
+  </div>
+
+  <div class="box">
+    <h3>2. Which CSS property changes text colour?</h3>
+    <input type="radio" name="q2" id="q20" class="right">
+    <label for="q20">color</label>
+    <span>Correct!</span><br>
+    <input type="radio" name="q2" id="q21" class="wrong">
+    <label for="q21">font-color</label>
+    <span>Wrong, try again.</span><br>
+    <input type="radio" name="q2" id="q22" class="wrong">
+    <label for="q22">text-style</label>
+    <span>Wrong, try again.</span><br>
+  </div>
+
+  <div class="box">
+    <h3>3. Which tag is used to add an image?</h3>
+    <input type="radio" name="q3" id="q30" class="wrong">
+    <label for="q30">picture-tag</label>
+    <span>Wrong, try again.</span><br>
+    <input type="radio" name="q3" id="q31" class="wrong">
+    <label for="q31">image</label>
+    <span>Wrong, try again.</span><br>
+    <input type="radio" name="q3" id="q32" class="right">
+    <label for="q32">img</label>
+    <span>Correct!</span><br>
+  </div>
+
+  <div class="box">
+    <h3>4. Which tag creates a link?</h3>
+    <input type="radio" name="q4" id="q40" class="wrong">
+    <label for="q40">link</label>
+    <span>Wrong, try again.</span><br>
+    <input type="radio" name="q4" id="q41" class="right">
+    <label for="q41">a</label>
+    <span>Correct!</span><br>
+    <input type="radio" name="q4" id="q42" class="wrong">
+    <label for="q42">href</label>
+    <span>Wrong, try again.</span><br>
+  </div>
+
+  <div class="box">
+    <h3>5. Which property changes the background colour?</h3>
+    <input type="radio" name="q5" id="q50" class="wrong">
+    <label for="q50">bgcolor</label>
+    <span>Wrong, try again.</span><br>
+    <input type="radio" name="q5" id="q51" class="wrong">
+    <label for="q51">color</label>
+    <span>Wrong, try again.</span><br>
+    <input type="radio" name="q5" id="q52" class="right">
+    <label for="q52">background-color</label>
+    <span>Correct!</span><br>
+  </div>
+
+  <input type="reset" value="Play Again" class="button">
+  </form>
+</body>
+</html>
